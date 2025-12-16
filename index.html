@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Homepage - College Predictor</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0b1120", // Deeper Blue
+                        "primary-light": "#1e293b", // Slate 800
+                        secondary: "#fbbf24", // Amber 400 (Complementary Bright Yellow)
+                        "secondary-hover": "#f59e0b", // Amber 500
+                        "background-light": "#F8FAFC", // Slate 50
+                        "background-dark": "#020617",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1e293b",
+                        "text-light": "#334155", // Slate 700
+                        "text-dark": "#cbd5e1", // Slate 300
+                    },
+                    fontFamily: {
+                        display: ["Roboto", "sans-serif"],
+                        body: ["Roboto", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "4px",
+                    },
+                },
+            },
+        };
+    </script>
+</head>
+
+<body
+    class="font-body bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark min-h-screen flex flex-col">
+    <header class="bg-primary shadow-xl border-b border-white/5 relative z-50 sticky top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3 cursor-pointer group">
+                    <div class="bg-white/10 p-2 rounded-lg group-hover:bg-white/20 transition-colors">
+                        <span class="material-icons text-secondary text-3xl">school</span>
+                    </div>
+                    <span class="text-white text-2xl font-bold tracking-tight">College<span
+                            class="text-secondary font-light">Predictor</span></span>
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a class="text-white hover:text-secondary font-medium transition-colors border-b-2 border-secondary"
+                        href="#">Home</a>
+                    <a class="text-gray-300 hover:text-secondary font-medium transition-colors hover:border-b-2 hover:border-secondary/50"
+                        href="#">Predictor</a>
+                    <a class="text-gray-300 hover:text-secondary font-medium transition-colors hover:border-b-2 hover:border-secondary/50"
+                        href="#">Exams</a>
+                    <a class="text-gray-300 hover:text-secondary font-medium transition-colors hover:border-b-2 hover:border-secondary/50"
+                        href="#">About Us</a>
+                    <a class="text-gray-300 hover:text-secondary font-medium transition-colors hover:border-b-2 hover:border-secondary/50"
+                        href="#">Contact Us</a>
+                </nav>
+                <div class="flex items-center space-x-4 text-white text-sm font-medium">
+                    <a class="hover:text-secondary transition-colors" href="#">Login</a>
+                    <a class="bg-secondary text-gray-900 px-5 py-2.5 rounded-md hover:bg-secondary-hover hover:shadow-lg transition-all duration-300 shadow-sm font-bold"
+                        href="#">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow">
+        <div class="relative bg-primary min-h-[600px] w-full overflow-hidden flex items-center justify-center">
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-primary/95 via-primary/80 to-background-light dark:to-background-dark z-10">
+            </div>
+            <img alt="University Campus Banner"
+                class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRAZwvVQJI9wxj1-ypFaay3RlL9IOZw8XDxPABSauMGFh1XZ52vUoH-Qcpps0X0EcqPt6bDe4D5bewccqPS1hatRdosgkIKg61sO1xiJuaF2DlQvslX7J0aWvMe42P71OQhL4UYseSQANYsAJOcpvs1Ip4CnJHDfasMhTxXRGR1S1UntsFP7fyTLga5BbC7Y437cQZdF34EakwDrkRvLI5LQj8XHnl9eCTBrgMUj1X_GEFbMBQs-6o5RVpNKY33E4vbS_4JNUEIrvo" />
+            <div class="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-10 pb-20">
+                <span
+                    class="inline-block py-1.5 px-4 rounded-full bg-secondary/20 text-secondary border border-secondary/40 text-sm font-bold uppercase tracking-wider mb-6 shadow-sm backdrop-blur-md">
+                    India's #1 College Predictor
+                </span>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight tracking-tight">
+                    Predict Your <span class="text-secondary">Dream College</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed font-light">
+                    Use your TS-EAMCET, AP EAMCET, JEE Mains, or Advanced rank to find the best engineering colleges for
+                    you.
+                </p>
+                <div class="max-w-4xl mx-auto relative group">
+                    <div
+                        class="absolute -inset-1 bg-gradient-to-r from-secondary/60 to-orange-500/60 rounded-xl blur-lg opacity-30 group-hover:opacity-60 transition duration-500">
+                    </div>
+                    <div
+                        class="relative flex items-center bg-[#1e293b] rounded-xl shadow-2xl border border-white/10 p-2 transition-all duration-300 group-hover:bg-[#253248] group-hover:border-white/20">
+                        <div class="pl-6 pr-4 hidden sm:block">
+                            <span class="material-icons text-4xl text-secondary">search</span>
+                        </div>
+                        <input
+                            class="w-full h-16 bg-transparent border-none text-white text-lg sm:text-xl placeholder-gray-400 focus:ring-0 focus:outline-none px-4 sm:px-0"
+                            placeholder="Enter Exam Name, College, or Rank..." type="text" />
+                        <div class="hidden md:flex items-center gap-2 pr-2">
+                            <select
+                                class="h-12 bg-primary/50 text-gray-300 text-sm border-none rounded-lg focus:ring-1 focus:ring-secondary cursor-pointer hover:bg-primary/70 transition-colors">
+                                <option>All Exams</option>
+                                <option>TS EAMCET</option>
+                                <option>AP EAMCET</option>
+                                <option>JEE Mains</option>
+                                <option>JEE Advanced</option>
+                            </select>
+                            <button
+                                class="bg-secondary hover:bg-secondary-hover text-gray-900 font-bold text-lg px-8 py-3.5 rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 whitespace-nowrap">
+                                Get Prediction
+                            </button>
+                        </div>
+                        <button class="md:hidden bg-secondary text-gray-900 p-3 rounded-lg mr-1">
+                            <span class="material-icons">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+                <p class="mt-6 text-sm text-gray-400">
+                    Popular: <a class="text-white hover:text-secondary underline decoration-secondary/50" href="#">IIT
+                        Bombay</a>, <a class="text-white hover:text-secondary underline decoration-secondary/50"
+                        href="#">JNTU Hyderabad</a>, <a
+                        class="text-white hover:text-secondary underline decoration-secondary/50" href="#">BITS
+                        Pilani</a>
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 -mt-20 relative z-30">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 p-6 hover:-translate-y-2 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center mb-4 group-hover:bg-blue-600 transition-colors">
+                        <span
+                            class="material-icons text-blue-600 dark:text-blue-400 text-3xl group-hover:text-white">engineering</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">JEE Advanced</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Predict your IIT seat based on your
+                        Advanced rank and category.</p>
+                    <a class="inline-flex items-center text-blue-600 dark:text-blue-400 font-bold hover:text-blue-700 dark:hover:text-blue-300 text-sm"
+                        href="#">
+                        Predict Now <span class="material-icons text-sm ml-1">arrow_forward</span>
+                    </a>
+                </div>
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 p-6 hover:-translate-y-2 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center mb-4 group-hover:bg-orange-600 transition-colors">
+                        <span
+                            class="material-icons text-orange-600 dark:text-orange-400 text-3xl group-hover:text-white">school</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">JEE Mains</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Find NITs, IIITs, and CFTIs suitable for
+                        your Mains percentile.</p>
+                    <a class="inline-flex items-center text-orange-600 dark:text-orange-400 font-bold hover:text-orange-700 dark:hover:text-orange-300 text-sm"
+                        href="#">
+                        Check Colleges <span class="material-icons text-sm ml-1">arrow_forward</span>
+                    </a>
+                </div>
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 p-6 hover:-translate-y-2 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center mb-4 group-hover:bg-green-600 transition-colors">
+                        <span
+                            class="material-icons text-green-600 dark:text-green-400 text-3xl group-hover:text-white">map</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">TS EAMCET</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Explore top engineering colleges in
+                        Telangana by rank.</p>
+                    <a class="inline-flex items-center text-green-600 dark:text-green-400 font-bold hover:text-green-700 dark:hover:text-green-300 text-sm"
+                        href="#">
+                        View Cutoffs <span class="material-icons text-sm ml-1">arrow_forward</span>
+                    </a>
+                </div>
+                <div
+                    class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-xl border border-gray-100 dark:border-gray-700 p-6 hover:-translate-y-2 transition-all duration-300 group">
+                    <div
+                        class="w-14 h-14 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center mb-4 group-hover:bg-purple-600 transition-colors">
+                        <span
+                            class="material-icons text-purple-600 dark:text-purple-400 text-3xl group-hover:text-white">analytics</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">AP EAMCET</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">Detailed analysis for Andhra Pradesh
+                        engineering seats.</p>
+                    <a class="inline-flex items-center text-purple-600 dark:text-purple-400 font-bold hover:text-purple-700 dark:hover:text-purple-300 text-sm"
+                        href="#">
+                        Start Prediction <span class="material-icons text-sm ml-1">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="bg-white dark:bg-background-dark py-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="rounded-2xl overflow-hidden shadow-2xl relative h-[300px] md:h-[400px] bg-primary">
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent z-10">
+                    </div>
+                    <div class="absolute inset-0 bg-cover bg-center opacity-60"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCWHRuN8HJLxFzTlBfkOHK7PO4LoAQ5s2TOqBkdsvPA5Ak9A7C6uh3x7cK_tnYi_uYWyKnXyrfuo97yCeBIt23xDPyIULHQSJLPiO3YMyXJIwZsFBwI-uX9hGoRouNwRyHFOUpJ0WUtUAdEUlvu20ve5aT6JrJNl7SlmuKH8BDDMbZTlBWEcdb5Vr8Gv7O6OJN5O4QqkGZlxc80jwCic_gGLQl_qNET_pp_z8tpcqg_o6r-TYLH9g-CA9zqSk6VOxsareOjndXkio6');">
+                    </div>
+                    <div class="absolute z-20 top-0 left-0 h-full flex flex-col justify-center px-8 md:px-16 max-w-2xl">
+                        <span
+                            class="inline-block px-3 py-1 bg-secondary text-primary text-xs font-bold uppercase tracking-wider rounded-sm w-fit mb-4">Featured</span>
+                        <h2 class="text-3xl md:text-5xl font-bold text-white mb-4 leading-tight">Admissions 2024:
+                            <br />Counseling Dates Announced</h2>
+                        <p class="text-gray-300 text-lg mb-8 line-clamp-2">Get the latest schedule for TS EAMCET and AP
+                            EAMCET counseling rounds. Check document verification dates now.</p>
+                        <div class="flex space-x-4">
+                            <button
+                                class="bg-secondary hover:bg-secondary-hover text-gray-900 font-bold px-6 py-3 rounded-lg transition-colors">Read
+                                More</button>
+                            <button
+                                class="border border-white/30 hover:bg-white/10 text-white font-medium px-6 py-3 rounded-lg transition-colors">View
+                                Schedule</button>
+                        </div>
+                    </div>
+                    <div class="absolute z-20 bottom-6 right-8 flex space-x-2">
+                        <button class="w-12 h-1 bg-secondary rounded-full"></button>
+                        <button class="w-8 h-1 bg-white/30 hover:bg-white/60 rounded-full transition-colors"></button>
+                        <button class="w-8 h-1 bg-white/30 hover:bg-white/60 rounded-full transition-colors"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-background-light dark:bg-background-dark py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2 space-y-12">
+                        <section>
+                            <div class="flex justify-between items-end mb-6">
+                                <div>
+                                    <h2
+                                        class="text-2xl font-bold text-gray-900 dark:text-white flex items-center gap-2">
+                                        <span class="material-symbols-outlined text-secondary">workspace_premium</span>
+                                        Best Engineering Colleges
+                                    </h2>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">Top rated institutions
+                                        based on placement and infrastructure</p>
+                                </div>
+                                <a class="text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
+                                    href="#">View All</a>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div
+                                    class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-lg transition-all">
+                                    <div class="h-32 bg-gray-200 relative">
+                                        <img alt="College" class="w-full h-full object-cover"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvIej_TaszpaCTeEplYKcAQlv_RbY8pO6kCQ6ppEFV8O4Rbqc-ap_hwjbD3vDp_Pvcz-wqcIOvIoHU2JcV62xf2iagbemNdVnUj_OZX72dN0uUNbKHcO4j_RGJmjGF5Tz9MG0Y7feUTDIvdAlHYYk7pPj8ex9YroPZuOSN8Np22kGbibiXZS8sNiA_9r_-oXn8g3Yy0FPVVrHrNMjVrcvJoAwbZotkzT59f4L7V7smZO9kkq0HZk8f-aIgAh95Gun8xkIbeRTOvtzF" />
+                                        <div
+                                            class="absolute top-3 right-3 bg-white dark:bg-gray-800 p-1 rounded shadow text-xs font-bold text-green-600">
+                                            Rank #1</div>
+                                    </div>
+                                    <div class="p-4">
+                                        <h3 class="font-bold text-lg text-gray-900 dark:text-white mb-1">IIT Bombay</h3>
+                                        <p class="text-xs text-gray-500 mb-3 flex items-center gap-1"><span
+                                                class="material-icons text-sm">location_on</span> Mumbai, Maharashtra
+                                        </p>
+                                        <div
+                                            class="flex justify-between items-center text-sm border-t border-gray-100 dark:border-gray-700 pt-3">
+                                            <span class="text-gray-600 dark:text-gray-300"><b>Avg. Package:</b> ₹23
+                                                LPA</span>
+                                            <a class="text-secondary-hover font-medium text-xs uppercase hover:underline"
+                                                href="#">Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div
+                                    class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-lg transition-all">
+                                    <div class="h-32 bg-gray-200 relative">
+                                        <img alt="College" class="w-full h-full object-cover"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuHaheV_hetYHhddE1Jv6O4x3_qtzuc-PRe-NyvUMS4yNxc8FMUhLG63FlkAwd-05auVYUlOLNqS-Mf9ByD5o1cDY7z9aymFiw1Zn0oErY0aqJVmFTvn4P2I2BZQS05lMol5B-jxVCTIuPp8RH7KJZ5kZm2qie5zquDCiGkPEWUaBR4dVPaKBOsLorg9fxQ_ODcwFiqVq4KCSA8Kaaps1bEVyxsnXyOcX9HUsgzHcePyjfrwwRH_QLpET0u_nQ1vL92cNsiaaDxBbL" />
+                                        <div
+                                            class="absolute top-3 right-3 bg-white dark:bg-gray-800 p-1 rounded shadow text-xs font-bold text-green-600">
+                                            Rank #4</div>
+                                    </div>
+                                    <div class="p-4">
+                                        <h3 class="font-bold text-lg text-gray-900 dark:text-white mb-1">IIT Madras</h3>
+                                        <p class="text-xs text-gray-500 mb-3 flex items-center gap-1"><span
+                                                class="material-icons text-sm">location_on</span> Chennai, Tamil Nadu
+                                        </p>
+                                        <div
+                                            class="flex justify-between items-center text-sm border-t border-gray-100 dark:border-gray-700 pt-3">
+                                            <span class="text-gray-600 dark:text-gray-300"><b>Avg. Package:</b> ₹21
+                                                LPA</span>
+                                            <a class="text-secondary-hover font-medium text-xs uppercase hover:underline"
+                                                href="#">Details</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section>
+                            <div class="flex justify-between items-end mb-6">
+                                <div>
+                                    <h2
+                                        class="text-2xl font-bold text-gray-900 dark:text-white flex items-center gap-2">
+                                        <span class="material-symbols-outlined text-red-500">trending_up</span>
+                                        Trending Colleges
+                                    </h2>
+                                    <p class="text-gray-500 dark:text-gray-400 text-sm mt-1">Most searched colleges this
+                                        week by students</p>
+                                </div>
+                                <a class="text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
+                                    href="#">View All</a>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div
+                                    class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-lg transition-all flex flex-col">
+                                    <div class="flex flex-row">
+                                        <div class="w-1/3 h-full min-h-[120px]">
+                                            <img alt="College" class="w-full h-full object-cover"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBQwYHCGG8CdlUKRqEOcIzAM6mpjauRTcgsAtsbZ098l2KBX1q9e_9q_lqyaFep9b6glbi_zcF4WUXDjfkdA38vR1ht5jxUh8pKaoFHS2fgudkuyRnsTcU8cUt5ortE4xTGF6xvwjpmy8z6dNpQ1B4_bdi3BTibaYry8zEDCsU4wyfke5i5-eH_YZGzXja-PRC87SQSUFXDbZWlg333MP9GT6V6xVwA5Ca0QguqmfGyh8kyOvMZM4faq8FyLbl06jHA2ojfPXqV2eM" />
+                                        </div>
+                                        <div class="w-2/3 p-4 flex flex-col justify-between">
+                                            <div>
+                                                <h3
+                                                    class="font-bold text-md text-gray-900 dark:text-white mb-1 leading-snug">
+                                                    JNTU Hyderabad</h3>
+                                                <p class="text-xs text-gray-500 mb-2">Autonomous • Hyderabad</p>
+                                            </div>
+                                            <div class="flex items-center gap-2">
+                                                <span
+                                                    class="bg-blue-100 text-blue-800 text-[10px] font-semibold px-2 py-0.5 rounded dark:bg-blue-200 dark:text-blue-800">Govt</span>
+                                                <span class="text-xs text-gray-500">4.2 <span
+                                                        class="material-icons text-[10px] text-yellow-400 align-middle">star</span></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="px-4 py-2 bg-gray-50 dark:bg-gray-800/50 border-t border-gray-100 dark:border-gray-700 text-xs text-gray-600 dark:text-gray-400 flex justify-between">
+                                        <span>TS EAMCET Cutoff: <b>2500</b></span>
+                                        <a class="text-blue-600 hover:text-blue-800 font-semibold" href="#">Predict</a>
+                                    </div>
+                                </div>
+                                <div
+                                    class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden hover:shadow-lg transition-all flex flex-col">
+                                    <div class="flex flex-row">
+                                        <div class="w-1/3 h-full min-h-[120px]">
+                                            <img alt="College" class="w-full h-full object-cover"
+                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcV03-OdyLcvzcaiPyMLaEhdOXn3Ni0JB6MAs-D4zSSwcwHMM_pTJ5ixLnSEkL3Ryv0PX1Bh5fi3uFuGKClWxwl03b3ufSdTlcGX71D62hyJVjFpMpOEckwN_78xUQrhUzbAseyFZfu8EGM8oXx7eJuwP6CgO2MddYkCrdTonrkBXAUjDqYPbwbygudN2uEWOrdekgkp4NpAKvyR9ARoHK0stHl4r_gTwJPmZ1ElR5_083j_MDKMaCRnhHbVoq_YceLlw8KCRpIQjS" />
+                                        </div>
+                                        <div class="w-2/3 p-4 flex flex-col justify-between">
+                                            <div>
+                                                <h3
+                                                    class="font-bold text-md text-gray-900 dark:text-white mb-1 leading-snug">
+                                                    BITS Pilani</h3>
+                                                <p class="text-xs text-gray-500 mb-2">Deemed • Hyderabad Campus</p>
+                                            </div>
+                                            <div class="flex items-center gap-2">
+                                                <span
+                                                    class="bg-green-100 text-green-800 text-[10px] font-semibold px-2 py-0.5 rounded dark:bg-green-200 dark:text-green-900">Pvt</span>
+                                                <span class="text-xs text-gray-500">4.8 <span
+                                                        class="material-icons text-[10px] text-yellow-400 align-middle">star</span></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="px-4 py-2 bg-gray-50 dark:bg-gray-800/50 border-t border-gray-100 dark:border-gray-700 text-xs text-gray-600 dark:text-gray-400 flex justify-between">
+                                        <span>BITSAT Score: <b>320+</b></span>
+                                        <a class="text-blue-600 hover:text-blue-800 font-semibold" href="#">Predict</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section>
+                            <div class="flex justify-between items-end mb-6">
+                                <div>
+                                    <h2
+                                        class="text-2xl font-bold text-gray-900 dark:text-white flex items-center gap-2">
+                                        <span class="material-symbols-outlined text-blue-600">apartment</span>
+                                        Top Engineering Colleges
+                                    </h2>
+                                </div>
+                                <a class="text-sm font-medium text-blue-600 dark:text-blue-400 hover:underline"
+                                    href="#">View Ranking</a>
+                            </div>
+                            <div
+                                class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg overflow-hidden">
+                                <div class="divide-y divide-gray-200 dark:divide-gray-700">
+                                    <div
+                                        class="p-4 flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors cursor-pointer group">
+                                        <div class="flex items-center gap-4">
+                                            <div
+                                                class="w-12 h-12 rounded bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-xl font-bold text-gray-400">
+                                                1</div>
+                                            <div>
+                                                <h4
+                                                    class="font-bold text-gray-900 dark:text-white group-hover:text-blue-600 transition-colors">
+                                                    Indian Institute of Technology, Delhi</h4>
+                                                <p class="text-xs text-gray-500">New Delhi, Delhi NCR</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-right hidden sm:block">
+                                            <div class="text-sm font-semibold text-gray-900 dark:text-white">NIRF Rank:
+                                                2</div>
+                                            <div class="text-xs text-green-600">Highest PKG: 2Cr+</div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="p-4 flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors cursor-pointer group">
+                                        <div class="flex items-center gap-4">
+                                            <div
+                                                class="w-12 h-12 rounded bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-xl font-bold text-gray-400">
+                                                2</div>
+                                            <div>
+                                                <h4
+                                                    class="font-bold text-gray-900 dark:text-white group-hover:text-blue-600 transition-colors">
+                                                    National Institute of Technology, Warangal</h4>
+                                                <p class="text-xs text-gray-500">Warangal, Telangana</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-right hidden sm:block">
+                                            <div class="text-sm font-semibold text-gray-900 dark:text-white">NIRF Rank:
+                                                21</div>
+                                            <div class="text-xs text-green-600">Highest PKG: 88LPA</div>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="p-4 flex items-center justify-between hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors cursor-pointer group">
+                                        <div class="flex items-center gap-4">
+                                            <div
+                                                class="w-12 h-12 rounded bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-xl font-bold text-gray-400">
+                                                3</div>
+                                            <div>
+                                                <h4
+                                                    class="font-bold text-gray-900 dark:text-white group-hover:text-blue-600 transition-colors">
+                                                    Osmania University</h4>
+                                                <p class="text-xs text-gray-500">Hyderabad, Telangana</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-right hidden sm:block">
+                                            <div class="text-sm font-semibold text-gray-900 dark:text-white">NIRF Rank:
+                                                112</div>
+                                            <div class="text-xs text-green-600">Highest PKG: 45LPA</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-3 bg-gray-50 dark:bg-gray-800/50 text-center">
+                                    <button class="text-sm font-medium text-blue-600 hover:text-blue-800">Show More
+                                        Colleges</button>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="lg:col-span-1 space-y-8">
+                        <div class="lg:sticky lg:top-24 space-y-8">
+                            <div
+                                class="bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm">
+                                <div
+                                    class="p-4 border-b border-gray-200 dark:border-gray-700 bg-primary/5 dark:bg-primary/20">
+                                    <h3 class="font-bold text-lg text-primary dark:text-white flex items-center gap-2">
+                                        <span class="material-icons text-secondary text-xl">notifications_active</span>
+                                        Latest Exam News
+                                    </h3>
+                                </div>
+                                <div class="p-4 space-y-6">
+                                    <div class="relative pl-6 border-l-2 border-gray-200 dark:border-gray-700 pb-2">
+                                        <div
+                                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-secondary border-4 border-white dark:border-gray-800">
+                                        </div>
+                                        <span
+                                            class="text-xs font-semibold text-blue-600 dark:text-blue-400 mb-1 block">2
+                                            Hours ago</span>
+                                        <a class="font-bold text-gray-900 dark:text-white hover:text-blue-600 text-sm leading-snug block mb-1"
+                                            href="#">
+                                            JEE Advanced 2024 Results Declared: Check Toppers List and Cutoff
+                                        </a>
+                                        <p class="text-xs text-gray-500">IIT Madras has released the results. Link
+                                            active now on jeeadv.ac.in.</p>
+                                    </div>
+                                    <div class="relative pl-6 border-l-2 border-gray-200 dark:border-gray-700 pb-2">
+                                        <div
+                                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-300 border-4 border-white dark:border-gray-800">
+                                        </div>
+                                        <span class="text-xs font-semibold text-gray-500 mb-1 block">Yesterday</span>
+                                        <a class="font-bold text-gray-900 dark:text-white hover:text-blue-600 text-sm leading-snug block mb-1"
+                                            href="#">
+                                            TS EAMCET Counseling Phase 1 Dates Revised
+                                        </a>
+                                        <p class="text-xs text-gray-500">The first phase of counseling registration date
+                                            extended to July 15th.</p>
+                                    </div>
+                                    <div class="relative pl-6 border-l-2 border-gray-200 dark:border-gray-700 pb-2">
+                                        <div
+                                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-300 border-4 border-white dark:border-gray-800">
+                                        </div>
+                                        <span class="text-xs font-semibold text-gray-500 mb-1 block">2 Days ago</span>
+                                        <a class="font-bold text-gray-900 dark:text-white hover:text-blue-600 text-sm leading-snug block mb-1"
+                                            href="#">
+                                            AP EAMCET Rank Cards Released Download Now
+                                        </a>
+                                        <p class="text-xs text-gray-500">Students can download their rank cards using
+                                            hall ticket number.</p>
+                                    </div>
+                                    <div class="relative pl-6 border-l-2 border-gray-200 dark:border-gray-700">
+                                        <div
+                                            class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-gray-300 border-4 border-white dark:border-gray-800">
+                                        </div>
+                                        <span class="text-xs font-semibold text-gray-500 mb-1 block">4 Days ago</span>
+                                        <a class="font-bold text-gray-900 dark:text-white hover:text-blue-600 text-sm leading-snug block mb-1"
+                                            href="#">
+                                            BITSAT Session 2 Admit Cards Available
+                                        </a>
+                                        <p class="text-xs text-gray-500">Slot booking closed. Download admit cards for
+                                            Aug session.</p>
+                                    </div>
+                                </div>
+                                <div class="p-3 border-t border-gray-200 dark:border-gray-700 text-center">
+                                    <a class="text-sm font-bold text-secondary-hover hover:text-secondary uppercase tracking-wide"
+                                        href="#">View All Updates</a>
+                                </div>
+                            </div>
+                            <div
+                                class="bg-gradient-to-br from-primary to-blue-900 rounded-lg p-6 text-center text-white shadow-lg">
+                                <span class="material-icons text-5xl text-secondary mb-3">psychology</span>
+                                <h3 class="text-xl font-bold mb-2">Confused about Branch?</h3>
+                                <p class="text-blue-100 text-sm mb-4">Take our free aptitude test to find the
+                                    engineering branch that suits your personality.</p>
+                                <button
+                                    class="bg-secondary text-primary font-bold py-2 px-6 rounded-full hover:bg-white transition-colors w-full">Start
+                                    Test</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <section class="py-16 bg-white dark:bg-gray-800 border-t border-gray-100 dark:border-gray-700">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl font-bold text-gray-900 dark:text-white">Why Use College Predictor?</h2>
+                        <p class="mt-4 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">We provide the most accurate
+                            and up-to-date data to help you make informed decisions.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="flex flex-col items-center text-center p-4">
+                            <div
+                                class="w-16 h-16 bg-blue-50 dark:bg-gray-700 rounded-full flex items-center justify-center mb-6">
+                                <span class="material-icons text-primary dark:text-blue-300 text-3xl">verified</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">99% Accuracy</h3>
+                            <p class="text-gray-600 dark:text-gray-400">Our algorithms are trained on last 5 years of
+                                counseling data to ensure high precision.</p>
+                        </div>
+                        <div class="flex flex-col items-center text-center p-4">
+                            <div
+                                class="w-16 h-16 bg-amber-50 dark:bg-gray-700 rounded-full flex items-center justify-center mb-6">
+                                <span class="material-icons text-secondary text-3xl">update</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Real-time Updates</h3>
+                            <p class="text-gray-600 dark:text-gray-400">We update our database immediately after every
+                                round of counseling.</p>
+                        </div>
+                        <div class="flex flex-col items-center text-center p-4">
+                            <div
+                                class="w-16 h-16 bg-green-50 dark:bg-gray-700 rounded-full flex items-center justify-center mb-6">
+                                <span
+                                    class="material-icons text-green-600 dark:text-green-400 text-3xl">psychology</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3">Smart Suggestions</h3>
+                            <p class="text-gray-600 dark:text-gray-400">Get personalized college options based on your
+                                category, region, and preferences.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </main>
+    <footer class="bg-primary text-white pt-16 pb-8 border-t border-primary-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="bg-white/10 p-1.5 rounded">
+                            <span class="material-icons text-2xl text-secondary">school</span>
+                        </div>
+                        <span class="text-xl font-bold">College<span
+                                class="text-secondary font-light">Predictor</span></span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Helping students find their dream colleges through data-driven rank prediction and counseling
+                        guidance. Accurate predictions for your bright future.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-gray-400 hover:text-gray-900 hover:bg-secondary transition-all duration-300"
+                            href="#"><span class="material-icons text-xl">facebook</span></a>
+                        <a class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-gray-400 hover:text-gray-900 hover:bg-secondary transition-all duration-300"
+                            href="#"><span class="material-icons text-xl">music_note</span></a>
+                        <a class="w-10 h-10 rounded-full bg-primary-light flex items-center justify-center text-gray-400 hover:text-gray-900 hover:bg-secondary transition-all duration-300"
+                            href="#"><span class="material-icons text-xl">smart_display</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h3
+                        class="text-sm font-bold uppercase tracking-wider text-white mb-6 border-b-2 border-secondary inline-block pb-1">
+                        Explore</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Engineering Colleges</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Management Colleges</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Medical Colleges</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">Top
+                                Universities</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3
+                        class="text-sm font-bold uppercase tracking-wider text-white mb-6 border-b-2 border-secondary inline-block pb-1">
+                        Tools</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">College Predictor</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Rank Predictor</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">College Comparer</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block" href="#">QnA
+                                Forum</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3
+                        class="text-sm font-bold uppercase tracking-wider text-white mb-6 border-b-2 border-secondary inline-block pb-1">
+                        Legal</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">About Us</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Privacy Policy</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Terms &amp; Conditions</a></li>
+                        <li><a class="hover:text-secondary hover:translate-x-1 transition-all inline-block"
+                                href="#">Grievance Redressal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>© 2024 College Predictor Inc. All rights reserved.</p>
+                <div class="mt-4 md:mt-0 flex items-center space-x-2">
+                    <span>Designed with</span>
+                    <span class="material-icons text-red-500 text-sm">favorite</span>
+                    <span>for students.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
